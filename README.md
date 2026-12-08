@@ -15,7 +15,7 @@ Click on any course below to view my notes, graded assignments, and certificate 
 *   [Course 4: Process Data from Dirty to Clean](./COURSE%204)
 *   [Course 5: Analyze Data to Answer Questions](./COURSE%205)
 *   [Course 6: Share Data Through the Art of Visualization](./COURSE%206)
-*   [Course 7: Introduction To Data Analysis Using Python] *(Coming soon)*
+*   [Course 7: Introduction to Data Analysis Using Python](./COURSE%207)
 *   [Course 8: Google Data Analytics Capstone: Complete a Case Study] *(Coming soon)*
 
 ---
@@ -59,6 +59,12 @@ In this course, I learned the foundations of data analytics, including:
 *   **Tableau:** Explored Tableau as a powerful data visualization tool to create dashboards and filters.
 *   **Data Storytelling:** Discovered how to craft compelling, data-driven narratives and effective presentations.
 *   **Presentation Skills:** Learned best practices for Q&A sessions and how to address data limitations during presentations.
+
+### Course 7: Introduction to Data Analysis Using Python
+*   **Python Fundamentals:** Learned the basics of object-oriented programming, including objects, classes, methods, and attributes.
+*   **Coding Skills:** Explored variables, data types (integers, floats, strings, booleans), functions, and conditional statements.
+*   **Control Flow & Data:** Practiced using for/while loops, manipulating strings, and organizing data using lists, tuples, dictionaries, and sets.
+*   **Libraries:** Gained hands-on experience with Jupyter Notebooks, NumPy, and pandas for advanced data analysis.
 
 ---
 *Disclaimer: This repository is for personal educational tracking and portfolio purposes. Course material and curriculum belong to Google and Coursera.*
