@@ -29,6 +29,7 @@ By the end of this course, I was able to:
 ## Course Syllabus
 
 **Module 1: Hello, Python!**
+
 You’ll discover the main features and benefits of the Python programming language, and how Python can help power your data analysis. Python is an object-oriented programming language based on objects that contain data and useful code. You’ll become familiar with the core concepts of object-oriented programming: object, class, method, and attribute. You’ll learn about Jupyter Notebooks, an interactive environment for coding and data work. You’ll investigate how to use variables and data types to store and organize your data; and, you'll begin practicing important coding skills.
 
 **Module 2: Functions and conditional statements**
