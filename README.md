@@ -16,7 +16,7 @@ Click on any course below to view my notes, graded assignments, and certificate 
 *   [Course 5: Analyze Data to Answer Questions](./COURSE%205)
 *   [Course 6: Share Data Through the Art of Visualization](./COURSE%206)
 *   [Course 7: Introduction to Data Analysis Using Python](./COURSE%207)
-*   [Course 8: Google Data Analytics Capstone: Complete a Case Study] *(Coming soon)*
+*   Course 8: Google Data Analytics Capstone: Complete a Case Study *(Coming soon)*
 
 ---
 
