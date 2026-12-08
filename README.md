@@ -16,7 +16,7 @@ Click on any course below to view my notes, graded assignments, and certificate 
 *   [Course 5: Analyze Data to Answer Questions](./COURSE%205)
 *   [Course 6: Share Data Through the Art of Visualization](./COURSE%206)
 *   [Course 7: Introduction to Data Analysis Using Python](./COURSE%207)
-*   Course 8: Google Data Analytics Capstone: Complete a Case Study *(Coming soon)*
+*   [Course 8: Google Data Analytics Capstone: Complete a Case Study](./COURSE%208)
 
 ---
 
@@ -65,6 +65,12 @@ In this course, I learned the foundations of data analytics, including:
 *   **Coding Skills:** Explored variables, data types (integers, floats, strings, booleans), functions, and conditional statements.
 *   **Control Flow & Data:** Practiced using for/while loops, manipulating strings, and organizing data using lists, tuples, dictionaries, and sets.
 *   **Libraries:** Gained hands-on experience with Jupyter Notebooks, NumPy, and pandas for advanced data analysis.
+
+### Course 8: Google Data Analytics Capstone: Complete a Case Study
+*   **Portfolio Strategy:** Learned the benefits of case studies and portfolios in the job search, and explored different platforms for hosting projects online.
+*   **Interview Prep:** Explored real-world job interview scenarios, common interview questions, and practiced crafting an elevator pitch.
+*   **AI in Analytics:** Learned AI skills from Google experts to help complete data analytics tasks.
+*   **Next Steps:** Learned how to claim my Google Data Analytics Certificate badge and utilize job search benefits (Big Interview, Byteboard).
 
 ---
 *Disclaimer: This repository is for personal educational tracking and portfolio purposes. Course material and curriculum belong to Google and Coursera.*
