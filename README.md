@@ -17,6 +17,7 @@ Click on any course below to view my notes, graded assignments, and certificate 
 *   [Course 6: Share Data Through the Art of Visualization](./COURSE%206)
 *   [Course 7: Introduction to Data Analysis Using Python](./COURSE%207)
 *   [Course 8: Google Data Analytics Capstone: Complete a Case Study](./COURSE%208)
+*   [Google Data Analytics Professional Certificate](https://github.com/DataWithMowa/Google-Data-Analytics-Professional-Certificate/blob/main/Google%20Data%20Analytics%20Professional%20Certificate%20From%20Coursera.pdf)
 
 ---
 
